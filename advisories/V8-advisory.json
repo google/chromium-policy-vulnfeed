@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6.7",
   "id": "V8-FRESHNESS",
-  "modified": "2026-12-30T00:29:08Z",
+  "modified": "2026-12-31T00:27:59Z",
   "published": "2024-11-22T15:36:05Z",
   "summary": "Outdated dependency on V8 found (see details)",
   "details": "Outdated dependency on V8 found (see [policy](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/security/updates.md)).\n\nPlease update to the latest [beta](https://chromium.googlesource.com/v8/v8.git/+/refs/heads/beta), [stable](https://chromium.googlesource.com/v8/v8.git/+/refs/heads/stable), or [extended stable](https://chromium.googlesource.com/v8/v8.git/+/refs/heads/extended) versions.",
@@ -16,16 +16,16 @@
               "introduced": "0"
             },
             {
-              "fixed": "ac27cdef9f6b34eb0df0842974001cc4fcca4dbc"
-            },
-            {
-              "fixed": "ad0155d108f066b65cc1a87105f33f7c9e10adc0"
-            },
-            {
-              "fixed": "eb3ba74616725c46e8b1c731a222c2008b8605f0"
-            },
-            {
               "fixed": "4d0da82b9233131707db95a3a965a30e653f2688"
+            },
+            {
+              "fixed": "765016e569d2f331ef9d5de6d34aa6cd7319fd7b"
+            },
+            {
+              "fixed": "a4ab7dacbf09da8149be0120f757071c0684c9c6"
+            },
+            {
+              "fixed": "bc8beb635fb9defdffb1669f6a63294273675942"
             }
           ]
         }
